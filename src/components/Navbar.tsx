@@ -19,16 +19,16 @@ const Navbar = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
-            <a href="#features" className="text-foreground hover:text-primary transition-colors font-medium">
+            <a href="/#features" className="text-foreground hover:text-primary transition-colors font-medium">
               Features
             </a>
-            <a href="#ride" className="text-foreground hover:text-primary transition-colors font-medium">
+            <a href="/#ride" className="text-foreground hover:text-primary transition-colors font-medium">
               Book a Ride
             </a>
-            <a href="#driver" className="text-foreground hover:text-primary transition-colors font-medium">
-              Drive with Us
+            <a href="/driver-portal" className="text-foreground hover:text-primary transition-colors font-medium">
+              Driver Portal
             </a>
-            <a href="#support" className="text-foreground hover:text-primary transition-colors font-medium">
+            <a href="/#support" className="text-foreground hover:text-primary transition-colors font-medium">
               Support
             </a>
           </div>
@@ -53,16 +53,16 @@ const Navbar = () => {
         {isOpen && (
           <div className="md:hidden py-6 animate-fade-in">
             <div className="flex flex-col gap-4">
-              <a href="#features" className="text-foreground hover:text-primary transition-colors font-medium py-2">
+              <a href="/#features" className="text-foreground hover:text-primary transition-colors font-medium py-2">
                 Features
               </a>
-              <a href="#ride" className="text-foreground hover:text-primary transition-colors font-medium py-2">
+              <a href="/#ride" className="text-foreground hover:text-primary transition-colors font-medium py-2">
                 Book a Ride
               </a>
-              <a href="#driver" className="text-foreground hover:text-primary transition-colors font-medium py-2">
-                Drive with Us
+              <a href="/driver-portal" className="text-foreground hover:text-primary transition-colors font-medium py-2">
+                Driver Portal
               </a>
-              <a href="#support" className="text-foreground hover:text-primary transition-colors font-medium py-2">
+              <a href="/#support" className="text-foreground hover:text-primary transition-colors font-medium py-2">
                 Support
               </a>
               <div className="flex flex-col gap-2 pt-4 border-t border-border">
